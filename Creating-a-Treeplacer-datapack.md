@@ -7,7 +7,7 @@ Treeplacer's ability is completely reliant upon a [datapack](https://minecraft.f
 
 `treeplacer/sapling_overrides/single/{your files here for single saplings}`
 
-### User defined files
+### Where to place user defined files
 * First determine what sapling you want to override. Gather both its namespace and item id. Both of these show with advance tooltips(f3+h to toggle) in game as `namespace:item_id`
 
 * Let's say we are creating a sapling override for Windswept's chestnut tree. In game it shows as `windswept:chestnut_sapling`.
