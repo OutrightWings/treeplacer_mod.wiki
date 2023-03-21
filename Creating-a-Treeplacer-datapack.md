@@ -1,7 +1,6 @@
-# Datapack
 Treeplacer's ability is completely reliant upon a [datapack](https://minecraft.fandom.com/wiki/Data_pack).
 
-### The structure of a treeplacer datapack is as follows:
+### Datapack Structure
 
 `treeplacer/sapling_overrides/mega/{your files here for 2x2 saplings}`
 
@@ -18,6 +17,6 @@ Treeplacer's ability is completely reliant upon a [datapack](https://minecraft.f
 
 * The final path of this file is `treeplacer/sapling_overrides/mega/windswept/chestnut_sapling.json`
 
-### Notes
+### Notes about datapacks
 * You can have as many namespaces and saplings in those namespaces as you wish
 * Minecraft saplings must be inside the minecraft namespace
