@@ -2,16 +2,17 @@ Both mega and single overrides follow the same format
 ### Json format
 ```
 {
-   "namespace:biome_id" : "namespace:feature_id"
+   "namespace:key_id" : "namespace:feature_id"
 }
 ```
 For multiple entries add commas between:
 ```
 {
-   "namespace:biome_id" : "namespace:feature_id",
-   "namespace:biome_id" : "namespace:feature_id"
+   "namespace:key_id" : "namespace:feature_id",
+   "namespace:key_id" : "namespace:feature_id"
 }
 ```
+The key_id can be either a biome or a block. If it is a block it will check the block the sapling is on to determine the override. Blocks take precedent over biomes. 
 ### Finding biome id's
 * If you are in the biome you want the id of, check the F3 debug menu. There is an entry labeled `Biome:`
 * If you want to browse all biome id's in your game use the command `/locate biome ...`. The auto fill will show you all possible options as you type.
