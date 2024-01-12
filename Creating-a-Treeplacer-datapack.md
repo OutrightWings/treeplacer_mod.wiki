@@ -2,9 +2,9 @@ Treeplacer's ability is completely reliant upon a [datapack](https://minecraft.f
 
 ### Datapack Structure
 
-`{datapack Name}/sapling_overrides/mega/{your files here for 2x2 saplings}`
+`{datapack Folder Name}/data/sapling_overrides/mega/{your files here for 2x2 saplings}`
 
-`{datapack Name}/sapling_overrides/single/{your files here for single saplings}`
+`{datapack Folder Name}/data/sapling_overrides/single/{your files here for single saplings}`
 
 ### Where to place user defined files
 * First determine what sapling you want to override. Gather both its namespace and item id. Both of these show with advance tooltips(f3+h to toggle) in game as `namespace:item_id`
