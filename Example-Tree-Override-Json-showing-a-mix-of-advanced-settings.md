@@ -1,0 +1,34 @@
+```
+{
+    "replace": false,
+    "values": {
+        "treeplacer:all_biomes":[
+            {
+                "feature":"minecraft:birch",
+                "weird":true
+            },
+            {
+                "feature":"minecraft:fancy_oak",
+                "weird":false
+            }
+        ],
+        "minecraft:plains":[
+            {
+                "feature":"minecraft:spruce",
+                "weight":1,
+                "y":{
+                    "max":70
+                },
+                "weird":false,
+                "block":[{"id":"minecraft:podzol"},{"id":"minecraft:coarse_dirt"}]
+            },
+            {
+                "feature":"minecraft:jungle_tree",
+                "weight":2,
+                "block":[{"id":"minecraft:podzol"}]
+            }
+        ],
+        "minecraft:dirt":"minecraft:acacia"
+    }
+}
+```
